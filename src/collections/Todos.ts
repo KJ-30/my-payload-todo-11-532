@@ -38,5 +38,15 @@ export const Todos: CollectionConfig = {
       type: 'date',
       defaultValue: new Date(),
     },
+    {
+      name: 'priority',
+      type: 'select',
+      options: [
+        { label: 'Low', value: 'low' },
+        { label: 'Medium', value: 'medium' },
+        { label: 'High', value: 'high' },
+      ],
+      defaultValue: 'medium',
+    },
   ],
 }
