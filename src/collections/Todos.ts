@@ -29,6 +29,16 @@ export const Todos: CollectionConfig = {
       relationTo: 'media',
     },
     {
+      name: 'priority',
+      type: 'select',
+      options: [
+        { label: 'Low', value: 'low' },
+        { label: 'Medium', value: 'medium' },
+        { label: 'High', value: 'high' },
+      ],
+      defaultValue: 'medium',
+    },
+    {
       name: 'createdAt',
       type: 'date',
       defaultValue: new Date(),
